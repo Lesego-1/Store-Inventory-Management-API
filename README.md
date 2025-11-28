@@ -46,7 +46,7 @@ A **full-featured ASP.NET Core Web API** for managing store inventory, built wit
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/store-inventory-api.git
+git clone https://github.com/Lesego-1/Store-Inventory-Management-API.git
 cd store-inventory-api
 ````
 
