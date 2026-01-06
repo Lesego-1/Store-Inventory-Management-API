@@ -1,6 +1,6 @@
 # 🏬 Store Inventory Management API
 
-A **full-featured ASP.NET Core Web API** for managing store inventory, built with **C#, Entity Framework Core, and SQL Server**. This project demonstrates practical skills in building scalable REST APIs, clean architecture, and database management—perfect for showcasing in your portfolio as a junior developer.
+A **full-featured ASP.NET Core Web API** for managing store inventory, built with **C#, Entity Framework Core, and SQL Server**. This project demonstrates practical skills in building scalable REST APIs, clean architecture, and database management.
 
 ---
 
